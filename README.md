@@ -44,6 +44,23 @@ contained whether or not it cooperates. New here? Start with the [IAIso framewor
 for the model, then pick the system above that matches your angle. Full list: [SmartTasksOrg on GitHub](https://github.com/SmartTasksOrg).
 <!-- /smarttasks-finder -->
 
+<!-- smarttasks-stackmap -->
+## ðŸ§± Where this fits in the stack
+
+Position of **sf-smartnetguard** in the SmartTasks / IAIso dependency graph, derived from the repos' own manifests. Full map: [dependency & link matrix](https://github.com/SmartTasksOrg/IAISO/blob/main/IAIso/DEPENDENCY_MATRIX.md).
+
+**Supporting repos it depends on (upstream):** [iaiso-governor-rs](https://github.com/SmartTasksOrg/iaiso-governor-rs)
+
+**Dependent repos that build on it (downstream):** none declared yet.
+
+```mermaid
+flowchart TD
+  iaiso_governor_rs([iaiso-governor-rs]) --> sf_smartnetguard
+  sf_smartnetguard([sf-smartnetguard]):::self
+  classDef self fill:#0b6,stroke:#073,color:#fff;
+```
+<!-- /smarttasks-stackmap -->
+
 ## The problem
 
 A real network is a multivendor fleet, and the two things that hurt — a device pinned at
